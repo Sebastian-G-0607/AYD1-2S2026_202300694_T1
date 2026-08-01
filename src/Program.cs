@@ -11,11 +11,11 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-app.MapGet("/api/cancion-favorita", () =>
+app.MapGet("/api/album-favorito", () =>
 {
-    return new CancionFavorita("Mourning", "Post Malone");
+    return new CancionFavorita("AUSTIN", "Post Malone");
 })
-.WithName("GetCancionFavorita");
+.WithName("GetAlbumFavorito");
 
 app.Run();
 
