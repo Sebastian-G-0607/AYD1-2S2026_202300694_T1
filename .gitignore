@@ -1,0 +1,309 @@
+## ---------------------------------------------------------------
+## .gitignore para proyecto ASP.NET Core 10 moderno
+## ---------------------------------------------------------------
+
+## -------------------------------
+## Sección: .NET / ASP.NET Core
+## -------------------------------
+
+# Resultados de compilación
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Archivos generados por .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.pidb
+*.swp
+*.svclog
+*.scc
+
+# Compilación de proyectos web
+*.publishproj
+*.publishsettings
+PublishScripts/
+*.pubxml
+*.pubxml.user
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+project.assets.json
+project.nuget.cache
+*.nuget.dgspec.json
+
+# Paquetes y dependencias restauradas
+[Pp]ackages/
+*.nuget.cache
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.sln.ide/
+*.vshistory.suo
+*.vspscc
+*.vssscc
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Archivos de configuración de usuario por proyecto (NO ignorar *.sln, *.slnx, *.csproj)
+*.csproj.user
+*.vbproj.user
+*.fsproj.user
+*.dbproj.user
+*.rsproj.user
+
+# Configuración de usuario
+*.rsuser
+
+# -------------------------------
+## Sección: Herramientas de build
+## -------------------------------
+
+# MSBuild
+*.msbproj
+*.metaproj
+*.metaproj.tmp
+
+# TFS
+$tf/
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# DotCover
+*.dotCover
+
+# Coverlet / cobertura de código
+coverage/
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+
+# ReportGenerator
+report/
+ReportGenerator/
+
+# -------------------------------
+## Sección: Pruebas
+## -------------------------------
+
+# Resultados de pruebas
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+TestResults/
+*.trx
+*.tmi
+*.tmi.config
+*.testlog
+*.log
+
+# xUnit
+xunit-results.xml
+xunit-results.html
+
+# NUnit
+*.TestResult.xml
+nunit-*.xml
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+playwright.config.local.ts
+
+# -------------------------------
+## Sección: Entity Framework Core
+## -------------------------------
+
+# Migraciones temporales y snapshots
+*.dbmdl
+*.dbproj
+*.dbproj.schemaview
+*.ldf
+*.mdf
+
+# EF Core snapshots (decide si quieres versionarlos; por defecto se conservan)
+# *.ModelSnapshot.cs
+
+# -------------------------------
+## Sección: Secretos y configuración local
+## -------------------------------
+
+# Secret Manager
+secrets.json
+appsettings.*.Secrets.json
+appsettings.Local.json
+appsettings.Development.Local.json
+
+# User secrets
+*.secrets.json
+*.secret.json
+
+# Variables de entorno locales
+.env
+.env.*
+!.env.example
+
+# Certificados y claves
+*.pfx
+*.p12
+*.key
+*.cert
+*.crt
+*.pem
+*.jks
+
+# -------------------------------
+## Sección: Contenedores / Docker
+## -------------------------------
+
+# Docker
+.docker/
+docker-compose.override.yml
+docker-compose.*.local.yml
+
+# Volúmenes locales
+volumes/
+data/
+
+# -------------------------------
+## Sección: Node.js / Frontend (Blazor, SPA, wwwroot)
+## -------------------------------
+
+# Dependencias
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Build de frontend
+dist/
+build/
+wwwroot/dist/
+wwwroot/lib/
+wwwroot/build/
+
+# Cache de paquetes
+.npm/
+.yarn/cache
+.yarn/install-state.gz
+.pnp.
+
+# -------------------------------
+## Sección: Herramientas de calidad / CI
+## -------------------------------
+
+# SonarQube / SonarCloud
+.sonar/
+.sonarcloud/
+.scannerwork/
+sonar-project.properties.local
+
+# EditorConfig local
+.editorconfig.local
+
+# -------------------------------
+## Sección: Sistema operativo
+## -------------------------------
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# -------------------------------
+## Sección: Logs y temporales
+## -------------------------------
+
+*.log
+logs/
+*.tmp
+*.temp
+*.swp
+*.swo
+*.orig
+
+# -------------------------------
+## Sección: Archivos generados / scaffolding
+## -------------------------------
+
+# Nota: Los archivos .g.cs, .generated.cs y .designer.cs generados por el SDK
+# ya están cubiertos por [Oo]bj/. No se ignoran globalmente para no afectar
+# código fuente legítimo de generadores (source generators).
+
+# AspNetCore.OpenApi / Scalar / Swagger generados en runtime
+swagger.json
+swagger.yaml
+openapi.json
+openapi.yaml
+
+# -------------------------------
+## Sección: Otros
+## -------------------------------
+
+# Archivos de respaldo
+*.bak
+*.backup
+*.old
+
+# Carpetas de salida de publicación
+publish/
+published/
+[Pp]ublished/
+
+# Archivos de configuración local de IIS
+*.publishproj.user
+
+# Archivos de caché de herramientas
+*.cache.json
+*.cache.txt
